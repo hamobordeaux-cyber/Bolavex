@@ -1,0 +1,11 @@
+name = "bolavex-auto-news"
+main = "index.js"
+compatibility_date = "2026-01-01"
+
+[triggers]
+crons = ["0 */6 * * *"]
+
+# Set secrets before deploying:
+#   npx wrangler secret put GEMINI_API_KEY
+#   npx wrangler secret put FOOTBALL_DATA_TOKEN
+#   npx wrangler secret put FIRESTORE_ADMIN_TOKEN
